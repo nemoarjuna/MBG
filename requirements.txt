@@ -1,0 +1,10 @@
+fastapi>=0.115.0
+uvicorn>=0.32.0
+websockets>=13.0
+pydivert>=2.1.0
+argon2-cffi>=23.1.0
+PyJWT>=2.9.0
+pydantic>=2.9.0
+psutil>=6.0.0
+pytest>=8.3.0
+httpx>=0.27.0

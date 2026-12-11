@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/utils.ts","./src/components/speedchart.tsx","./src/pages/blockedsitespage.tsx","./src/pages/dashboardpage.tsx","./src/pages/devicespage.tsx","./src/pages/loginpage.tsx","./src/pages/logspage.tsx","./src/pages/macregistrypage.tsx","./src/pages/settingspage.tsx"],"version":"5.9.3"}
